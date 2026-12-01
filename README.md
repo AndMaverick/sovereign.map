@@ -2,7 +2,7 @@
 
 Know who stands behind your AI stack, then enforce your own rules about it.
 
-sovereign.map 1.0.0 joins two tools that answer the two questions a sovereignty review always reaches. The first: which companies do we actually depend on, who owns them and where are they incorporated? The second: does our architecture break the residency, control and transfer rules we have set? This repository is the open source rule engine. The commercial edition adds the intelligence, is built to be sold as an agent skill on Agensi, and contains this engine unchanged.
+sovereign.map 1.0.0 joins two tools that answer the two questions a sovereignty review always reaches. The first: which companies do we actually depend on, who owns them and where are they incorporated? The second: does our architecture break the residency, control and transfer rules we have set? This repository is the open source rule engine. 
 
 ![A sovereign.map report: the opening discovery and a map of where the data goes](docs/images/report-discovery.jpg)
 
@@ -36,8 +36,6 @@ The estate view joins every repository in a folder and shows the few companies t
 ![The estate view: sixteen invented repositories converging on the companies behind them](docs/images/estate-view.jpg)
 
 The commercial edition is built for people who need to answer a regulator, a customer or a board about where their AI runs and who controls it, and who would rather hold the evidence than assemble it. Its research stays private. This repository stays open source and keeps developing.
-
-sovereign.map 1.0.0 is released through [Agensi](https://agensi.io).
 
 ## The open source engine
 
