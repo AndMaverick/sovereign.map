@@ -1,5 +1,46 @@
 # sovereign.map
 
+Know who stands behind your AI stack, then enforce your own rules about it.
+
+sovereign.map 1.0.0 joins two tools that answer the two questions a sovereignty review always reaches. The first: which companies do we actually depend on, who owns them and where are they incorporated? The second: does our architecture break the residency, control and transfer rules we have set? This repository is the open source rule engine. The commercial edition adds the intelligence, is built to be sold as an agent skill on Agensi, and contains this engine unchanged.
+
+![A sovereign.map report: the opening discovery and a map of where the data goes](docs/images/report-discovery.jpg)
+
+## The path from discovery to enforcement
+
+1. **Discover.** Point it at a repository. It reads the code locally and finds the AI and infrastructure providers in use.
+2. **Understand.** Each provider is traced to the company that owns it, the cloud that hosts it and the country where that company is incorporated, from a signed snapshot of sourced relationships.
+3. **Govern.** It drafts a starting architecture and policy from what it found. You edit them to say what is true and what your rules are.
+4. **Enforce.** The rule engine checks every data flow against your residency, control and transfer rules and names the fix. It gates pull requests and writes SARIF for code scanning.
+5. **Monitor.** It compares architectures before and after a change, and shows whether who stands behind your providers has changed between two dates.
+
+![Every provider traced to the company behind it and the country it answers to](docs/images/report-chain.jpg)
+
+## Open source and commercial
+
+| | This repository (MIT) | sovereign.map 1.0.0 (commercial) |
+|---|---|---|
+| Rule engine: residency, control and transfer rules, findings with fixes | Yes | Yes, this code unchanged |
+| Architecture diff for pull requests, SARIF, DOT and Mermaid output | Yes | Yes |
+| Reads a repository and finds the providers it uses | No | Yes |
+| Who owns, hosts and incorporates each provider, from a signed snapshot of sourced relationships | No | Yes |
+| Sovereignty Fingerprint, shareable Sovereignty Card, whole estate view | No | Yes |
+| Starting architecture and policy drafted from a scan | No | Yes |
+| Runs on your machine with no account and no telemetry | Yes | Yes |
+| Licence | MIT | Commercial licence, with this engine inside it under MIT |
+
+![A Sovereignty Card: one image of what a repository depends on](docs/images/sovereignty-card.jpg)
+
+The estate view joins every repository in a folder and shows the few companies they all lead back to.
+
+![The estate view: sixteen invented repositories converging on the companies behind them](docs/images/estate-view.jpg)
+
+The commercial edition is built for people who need to answer a regulator, a customer or a board about where their AI runs and who controls it, and who would rather hold the evidence than assemble it. Its research stays private. This repository stays open source and keeps developing.
+
+sovereign.map 1.0.0 is released through [Agensi](https://agensi.io).
+
+## The open source engine
+
 A bank in Dubai adds an assistant. Somewhere in the pipeline, a text embedding call goes to a server in Virginia. Nobody decided that. A default did. Months later a regulator asks where customer data is processed, and the honest answer is a search through code and invoices.
 
 sovereign.map asks the question before the regulator does. It models your architecture as nodes in jurisdictions and flows of named data classes, checks it against the residency, control and transfer rules you write, and tells you what to fix. It was built for regulated deployments in the Gulf and Southeast Asia, but the jurisdiction labels and the rules are yours, so it fits any regime. Standard library only, Python 3.10 to 3.13, typed.
