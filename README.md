@@ -191,4 +191,23 @@ MIT licensed. Built by [AndMaverick LLC](https://www.andmaverick.com).
 
 **Read the thinking:** [Your AI Has a Passport Problem](https://blog.andmaverick.com/your-ai-has-a-passport-problem?utm_source=github&utm_medium=repo&utm_campaign=sovereign.map)
 
+<!-- connected-work:start -->
+## Connected work
+
+Part of **Borders and language** in the AndMaverick body of work. Whose jurisdiction, whose script, whose data.
+
+**Read:**
+
+- [Your AI Has a Passport Problem](https://blog.andmaverick.com/your-ai-has-a-passport-problem)
+
+**Next to this:**
+
+- [identity.core](https://github.com/AndMaverick/identity.core). identity.core says who holds access. sovereign.map says whose jurisdiction the data sits in.
+- [living-atlas](https://github.com/AndMaverick/living-atlas). sovereign.map checks an architecture against your rules. living-atlas holds the dated, sourced ownership facts the rules depend on.
+
+**The problem area behind it:** working across borders. Built independently, with no employer or client material.
+
+[The whole map](https://github.com/AndMaverick/AndMaverick#how-it-connects)
+<!-- connected-work:end -->
+
 **If this is your problem.** If your data, language, or jurisdiction sits outside the assumptions of American AI infrastructure, that is work I do. Let us talk. [Begin a conversation](https://calendly.com/andmaverick?utm_source=github&utm_medium=repo&utm_campaign=sovereign.map).
